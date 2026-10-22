@@ -1,0 +1,24 @@
+{
+  "name": "julia-native",
+  "version": "0.0.1",
+  "description": "A TypeScript-powered native UI framework for .NET.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/masiprand151/julia-native.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/masiprand151/julia-native/issues"
+  },
+  "homepage": "https://github.com/masiprand151/julia-native#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
