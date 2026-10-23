@@ -4,7 +4,11 @@
   "description": "A TypeScript-powered native UI framework for .NET.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cbuild": "g++ native/julia_native.cpp -o native/julia_native.exe",
+    "win": "./native/julia_native.exe",
+    "build": "tsc",
+    "start": "tsc && node dist/App.js"
   },
   "repository": {
     "type": "git",
@@ -19,6 +23,11 @@
   },
   "homepage": "https://github.com/masiprand151/julia-native#readme",
   "devDependencies": {
+    "@types/node": "^26.6.5",
+    "node-gyp": "^13.1.0",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.9.2"
   }
 }
