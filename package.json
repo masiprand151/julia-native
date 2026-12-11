@@ -24,7 +24,7 @@
   "homepage": "https://github.com/masiprand151/julia-native#readme",
   "devDependencies": {
     "@types/node": "^26.6.5",
-    "node-gyp": "^13.1.0",
+    "node-gyp": "^13.2.0",
     "typescript": "^7.0.2"
   },
   "dependencies": {
